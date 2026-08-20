@@ -5,7 +5,7 @@ Welcome to my portfolio for the **Practical AI Cyber Defense Ops** course. This 
 ## 🚀 Course Progress Tracker
 
 ### Phase 1: Foundations & MCP Tooling
-- [ x] **Module 1:** Ecosystem Overview, Decision Framework & MCP Intro
+- [x] **Module 1:** Ecosystem Overview, Decision Framework & MCP Intro
 - [ ] **Module 2:** Building the First Security Tool & Context Monitoring
 - [ ] **Module 3:** Creating a Hayabusa MCP Wrapper
 - [ ] **Module 4:** Building a Detections Knowledge Base
